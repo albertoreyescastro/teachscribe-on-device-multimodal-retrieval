@@ -19,7 +19,7 @@
   <a href="NOTICE.md">Notice</a>
 </p>
 
-**I built and shipped TeachScribe's first on-device photo-search feature to all 50+ UK schools on its Early Years platform.** TeachScribe released the feature in its app on 19 November 2026. Feature-level usage metrics are pending.
+**I built and shipped TeachScribe's first on-device multimodal photo-search feature for its Early Years platform, now used in 50+ UK schools.** TeachScribe released the feature in its app on 19 November 2026. Adoption was reported by TeachScribe's founder in a [public LinkedIn recommendation](https://www.linkedin.com/in/albertoreyescastro/details/recommendations/) on 29 November 2026. Detailed feature-level usage and classroom impact metrics are pending.
 
 Early Years teachers write observations while they work. Finding the photo that goes with a note can mean scrolling back through a camera roll. I built an Android feature that ranks local photos against the observation and shows five suggestions. The teacher can select several or record that none match. Observation text and photos stay on the tablet during retrieval. The feature uses no face recognition.
 
